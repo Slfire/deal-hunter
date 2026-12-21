@@ -383,5 +383,16 @@
   "auc": 0.8635,
   "average_precision": 0.6413,
   "brier": 0.0983
+ },
+ {
+  "date": "2026-12-21",
+  "published": true,
+  "reason": "ok",
+  "rows": 75667,
+  "games": 5663,
+  "base_rate": 0.1853,
+  "auc": 0.8637,
+  "average_precision": 0.6552,
+  "brier": 0.0992
  }
 ]
