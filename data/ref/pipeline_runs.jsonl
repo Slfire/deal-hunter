@@ -1,4 +1,3 @@
-{"run_id": "40478397148", "date": "2026-10-27T09:25+00:00", "duration_min": 17.8, "games": 1415, "deals": 3060, "tests_pass": 31, "tests_warn": 0, "tests_fail": 0}
 {"run_id": "40480941899", "date": "2026-10-27T09:45+00:00", "duration_min": 17.7, "games": 1415, "deals": 3060, "tests_pass": 31, "tests_warn": 0, "tests_fail": 0}
 {"run_id": "40679194006", "date": "2026-10-28T11:39+00:00", "duration_min": 18.3, "games": 1419, "deals": 3060, "tests_pass": 31, "tests_warn": 0, "tests_fail": 0}
 {"run_id": "40866019279", "date": "2026-10-29T12:06+00:00", "duration_min": 34.3, "games": 1540, "deals": 3060, "tests_pass": 31, "tests_warn": 0, "tests_fail": 0}
@@ -58,3 +57,4 @@
 {"run_id": "51059941222", "date": "2026-12-22T12:52+00:00", "duration_min": 10.3, "games": 1537, "deals": 3060, "tests_pass": 45, "tests_warn": 0, "tests_fail": 0}
 {"run_id": "51330278107", "date": "2026-12-23T12:31+00:00", "duration_min": 12.7, "games": 1572, "deals": 3060, "tests_pass": 45, "tests_warn": 0, "tests_fail": 0}
 {"run_id": "51584755534", "date": "2026-12-24T12:39+00:00", "duration_min": 11.5, "games": 1560, "deals": 3060, "tests_pass": 45, "tests_warn": 0, "tests_fail": 0}
+{"run_id": "51783104500", "date": "2026-12-25T12:27+00:00", "duration_min": 14.1, "games": 1559, "deals": 3060, "tests_pass": 45, "tests_warn": 0, "tests_fail": 0}
